@@ -1,9 +1,0 @@
-README.md
-pyproject.toml
-ds_init/__init__.py
-ds_init/cli.py
-ds_init.egg-info/PKG-INFO
-ds_init.egg-info/SOURCES.txt
-ds_init.egg-info/dependency_links.txt
-ds_init.egg-info/entry_points.txt
-ds_init.egg-info/top_level.txt

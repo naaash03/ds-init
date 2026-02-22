@@ -1,5 +1,6 @@
 # Python cache folders created when code runs
 __pycache__/  # Python stores compiled bytecode here, which should not be committed
+*.pyc
 
 # Virtual environment folders (common names)
 .venv/  # Local venv directory (keeps dependencies out of git)
@@ -15,3 +16,8 @@ venv/  # Another common venv name
 
 # Environment / secrets
 .env  # Never commit secrets like API keys
+
+# Packaging/build artifacts
+*.egg-info/
+dist/
+build/
