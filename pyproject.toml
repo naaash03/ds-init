@@ -1,0 +1,17 @@
+[build-system] # This section tells Python how to build/install this package
+requires = ["setuptools>=68.0.0", "wheel"] # These are the build tools needed to package the project
+build-backend = "setuptools.build_meta" # This is the backend used by pip to build the package
+
+[project] # This section defines the package metadata (name, version, dependencies, etc.)
+name = "ds-init" # This is the name users will install (pip install -e .) and see in pip lists
+version = "0.1.0" # This is the initial version number for the tool
+description = "A CLI that generates clean data science project scaffolds." # Short description shown in packaging tools
+readme = "README.md" # This tells packaging tools to use README.md for long description
+requires-python = ">=3.10" # This ensures we have modern Python features and typing support
+dependencies = [] # We keep dependencies empty for now to stay lightweight and simple
+
+[project.scripts] # This defines command-line executables created at install time
+ds-init = "ds_init.cli:main" # This registers the ds-init command pointing to ds_init/cli.py main()
+
+[tool.setuptools] # setuptools-specific configuration
+packages = ["ds_init"] # This tells setuptools what Python package folder(s) to include

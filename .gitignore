@@ -1,0 +1,17 @@
+# Python cache folders created when code runs
+__pycache__/  # Python stores compiled bytecode here, which should not be committed
+
+# Virtual environment folders (common names)
+.venv/  # Local venv directory (keeps dependencies out of git)
+venv/  # Another common venv name
+
+# OS/editor noise
+.DS_Store  # macOS file metadata that should not be tracked
+.vscode/  # VS Code workspace settings are usually personal
+.idea/  # JetBrains IDE settings are usually personal
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/  # Jupyter autosaves checkpoints that don’t belong in git
+
+# Environment / secrets
+.env  # Never commit secrets like API keys
